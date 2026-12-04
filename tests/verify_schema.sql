@@ -37,7 +37,7 @@ BEGIN
         FROM information_schema.columns
         WHERE table_schema = 'public'
         AND table_name = 'students'
-        AND column_name = 'middle_name'
+        AND column_name = 'email'
     ) THEN
         RAISE EXCEPTION 'FAIL: email column is missing';
     END IF;
